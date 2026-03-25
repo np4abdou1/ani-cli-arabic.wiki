@@ -1,0 +1,16 @@
+= Welcome to the ani-cli-arabic Wiki =
+
+'''ani-cli-arabic''' is a powerful, terminal-based anime streaming tool designed specifically to provide Arabic subtitles. Whether you prefer a rich Terminal User Interface (TUI) or a minimal Command Line Interface (CLI), this tool offers a seamless, ad-free experience for discovering, watching, and tracking your favorite anime.
+
+== Quick Navigation ==
+* [[Installation]] - Get the app running on your system.
+* [[Usage and Features]] - Learn how to navigate, search, stream, and use advanced features like batch downloading.
+* [[Keyboard Shortcuts]] - Master the controls for quick navigation.
+* [[Configuration]] - Customize themes, players, and default behaviors.
+* [[Contributing]] - Want to help improve the project? Start here!
+
+== Key Highlights ==
+* '''Zero Ads:''' Enjoy a clean and uninterrupted streaming experience.
+* '''Dual Modes:''' Beautiful Rich-based TUI by default, with a fallback interactive CLI for narrow terminals or quick searches.
+* '''Discord Rich Presence:''' Automatically show your friends what episode you are currently watching.
+* '''Cross-Platform:''' Works smoothly on Windows and Linux systems.
